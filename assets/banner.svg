@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+  <defs>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#E9D5FF"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="60"/>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <clipPath id="round">
+      <rect width="1200" height="400" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <!-- background -->
+    <rect width="1200" height="400" fill="#0B0816"/>
+
+    <!-- drifting glow orbs -->
+    <g filter="url(#blur)">
+      <circle cx="250" cy="120" r="160" fill="#7C3AED" opacity="0.55">
+        <animate attributeName="cx" values="250;400;250" dur="14s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="120;210;120" dur="11s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="950" cy="300" r="180" fill="#4C1D95" opacity="0.75">
+        <animate attributeName="cx" values="950;800;950" dur="16s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="300;240;300" dur="13s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="700" cy="70" r="110" fill="#C4B5FD" opacity="0.25">
+        <animate attributeName="cy" values="70;160;70" dur="12s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- grid overlay -->
+    <rect width="1200" height="400" fill="url(#grid)"/>
+
+    <!-- corner labels -->
+    <g font-family="ui-monospace, 'SF Mono', Consolas, monospace" font-size="13" letter-spacing="3" fill="#A78BFA">
+      <circle cx="52" cy="52" r="4" fill="#A78BFA">
+        <animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="66" y="57" opacity="0.8">SOFTWARE ENGINEER APPRENTICE</text>
+      <text x="1152" y="57" text-anchor="end" opacity="0.8">ZÜRICH · CH</text>
+      <text x="48" y="355" opacity="0.55">C# · .NET · WPF</text>
+      <text x="1152" y="355" text-anchor="end" opacity="0.55">DEV × DESIGN</text>
+    </g>
+
+    <!-- name -->
+    <text x="614" y="220" text-anchor="middle"
+          font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+          font-size="140" font-weight="800" letter-spacing="28" fill="url(#title)" opacity="0">
+      ELIA
+      <animate attributeName="opacity" from="0" to="1" dur="1.2s" fill="freeze"/>
+    </text>
+
+    <!-- tagline -->
+    <text x="600" y="272" text-anchor="middle"
+          font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+          font-size="21" letter-spacing="5" fill="#C4B5FD" opacity="0">
+      dev by trade — designer by heart
+      <animate attributeName="opacity" from="0" to="0.85" begin="0.6s" dur="1.2s" fill="freeze"/>
+    </text>
+  </g>
+</svg>
