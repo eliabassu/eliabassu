@@ -24,49 +24,23 @@ and I enjoy the part where solid architecture turns into an interface that actua
 
 <h3><code>02</code> &nbsp;Stack</h3>
 
-<table>
-  <tr>
-    <td width="170"><sub><b>LANGUAGES</b></sub></td>
-    <td><img src="https://skillicons.dev/icons?i=cs,java,py,html,css,js&theme=dark" height="40" /></td>
-  </tr>
-  <tr>
-    <td><sub><b>FRAMEWORKS</b></sub></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=dotnet,react&theme=dark" height="40" />
-      &nbsp;
-      <img src="https://img.shields.io/badge/WPF-0B0816?style=flat-square&logo=dotnet&logoColor=A78BFA" />
-      <img src="https://img.shields.io/badge/.NET_MAUI-0B0816?style=flat-square&logo=dotnet&logoColor=A78BFA" />
-      <img src="https://img.shields.io/badge/Entity_Framework-0B0816?style=flat-square&logo=dotnet&logoColor=A78BFA" />
-    </td>
-  </tr>
-  <tr>
-    <td><sub><b>DATA</b></sub></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=mysql&theme=dark" height="40" />
-      &nbsp;
-      <img src="https://img.shields.io/badge/SQL_Server-0B0816?style=flat-square&logo=databricks&logoColor=A78BFA" />
-    </td>
-  </tr>
-  <tr>
-    <td><sub><b>DEVOPS & APIs</b></sub></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=docker,git,github&theme=dark" height="40" />
-      &nbsp;
-      <img src="https://img.shields.io/badge/OpenShift-0B0816?style=flat-square&logo=redhatopenshift&logoColor=A78BFA" />
-      <img src="https://img.shields.io/badge/Swagger-0B0816?style=flat-square&logo=swagger&logoColor=A78BFA" />
-    </td>
-  </tr>
-  <tr>
-    <td><sub><b>TOOLS</b></sub></td>
-    <td><img src="https://skillicons.dev/icons?i=visualstudio,vscode,unity&theme=dark" height="40" /></td>
-  </tr>
-  <tr>
-    <td><sub><b>DESIGN</b></sub></td>
-    <td><img src="https://skillicons.dev/icons?i=figma,ps,blender&theme=dark" height="40" /></td>
-  </tr>
-</table>
+<sub><b>LANGUAGES</b></sub><br>
+<img src="https://skillicons.dev/icons?i=cs,java,py,dart,ts,html,css,js&theme=dark" height="40" />
 
-<br>
+<sub><b>FRAMEWORKS</b></sub><br>
+<img src="https://skillicons.dev/icons?i=dotnet,flutter,react&theme=dark" height="40" />
+
+<sub><b>DATA</b></sub><br>
+<img src="https://skillicons.dev/icons?i=mysql,sqlite&theme=dark" height="40" />
+
+<sub><b>DEVOPS</b></sub><br>
+<img src="https://skillicons.dev/icons?i=docker,github,githubactions,linux&theme=dark" height="40" />
+
+<sub><b>TOOLS</b></sub><br>
+<img src="https://skillicons.dev/icons?i=git,visualstudio,vscode,nodejs,postman,powershell,unity,windows&theme=dark" height="40" />
+
+<sub><b>DESIGN</b></sub><br>
+<img src="https://skillicons.dev/icons?i=figma,ps,ai,ae,blender&theme=dark" height="40" />
 
 <h3><code>03</code> &nbsp;Now</h3>
 
